@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f766e'/><g fill='white'><path d='M6.8 6.8h6.6l-2.3 3.8-.5 14.6h-1l-.5-14.6z'/><path d='M18.6 6.8h6.6l-2.3 3.8-.5 14.6h-1l-.5-14.6z'/><path d='M10.2 10.9 14.2 8.3 14.9 12.2 22 24.3 21.2 24.9 13.3 13.2z'/></g></svg>" />
+    <title>Nabu</title>
+    <meta name="color-scheme" content="light dark" />
+    <!-- Before first paint: the Aa menu's choices (src/shell/prefs.ts, same key and rules) and the page colour, so neither flashes. -->
+    <script>
+      try {
+        var a = JSON.parse(localStorage.getItem('dfkb-aa-v1') || '{}') || {}, d = document.documentElement
+        if (a.theme === 'light' || a.theme === 'dark') d.setAttribute('data-theme', a.theme)
+        if (a.text === 'sm' || a.text === 'lg') d.setAttribute('data-text', a.text)
+        if (a.width === 'wide') d.setAttribute('data-width', 'wide')
+      } catch (e) {}
+    </script>
+    <style>
+      :root { color-scheme: light dark; background: light-dark(#f3f2ee, #19191b); }
+      :root[data-theme='light'] { color-scheme: light; }
+      :root[data-theme='dark'] { color-scheme: dark; }
+    </style>
+    <script type="module" crossorigin src="/df-kb-preview/assets/index-C6-aCeuN.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
